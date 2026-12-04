@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03.8",
- "notes": "Setup \u2192 Content file: when you get a newer content file, save it in Downloads and update in one click; your Anki progress is kept. The new content file adds Low / Medium / High intensity tags, so the Plan can study just the Medium or Low cards. Also includes everything in 2026.12.03.7.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.8",
+ "version": "2026.12.03.9",
+ "notes": "Dashboard: paste your RadPrimer Performance page (Cmd+A, Cmd+C) to see your score and percentile by section. The plan then counts exactly which questions you have left and puts your weakest sections first, naming them in the final review. Your scores stay on your computer. Also includes the content-file update from 2026.12.03.8.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.9",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Mac_AppleSilicon_2026.12.03.8.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Mac_Intel_2026.12.03.8.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Windows_Setup_2026.12.03.8.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.9/CoreStudy_Mac_AppleSilicon_2026.12.03.9.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.9/CoreStudy_Mac_Intel_2026.12.03.9.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.9/CoreStudy_Windows_Setup_2026.12.03.9.exe"
  }
 }
