@@ -1,4 +1,4 @@
-{"version": "2026.12.03.2",
- "notes": "Anki review stats, update check, Grok and per-job AI choices, card style, book-to-card, tag your other decks, intensity decks.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.2",
- "downloads": {"mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.2/CoreStudy_Mac_AppleSilicon_2026.12.03.2.dmg", "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.2/CoreStudy_Mac_Intel_2026.12.03.2.dmg", "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.2/CoreStudy_Windows_Setup_2026.12.03.2.exe"}}
+{"version": "2026.12.03.3",
+ "notes": "The setup wizard now offers to tag your other Anki cards with exam topics, with a time estimate.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.3",
+ "downloads": {"mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Mac_AppleSilicon_2026.12.03.3.dmg", "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Mac_Intel_2026.12.03.3.dmg", "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Windows_Setup_2026.12.03.3.exe"}}
