@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03.7",
- "notes": "Planner: set a date to finish your new Anki cards, choose to study only the Medium or Low intensity cards (shown when your deck has intensity tiers), and question banks and books with a finish date get a steady daily pace. A one-chapter book can count as one section. New-card counts no longer include cards you've suspended.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.7",
+ "version": "2026.12.03.8",
+ "notes": "Setup \u2192 Content file: when you get a newer content file, save it in Downloads and update in one click; your Anki progress is kept. The new content file adds Low / Medium / High intensity tags, so the Plan can study just the Medium or Low cards. Also includes everything in 2026.12.03.7.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.8",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.7/CoreStudy_Mac_AppleSilicon_2026.12.03.7.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.7/CoreStudy_Mac_Intel_2026.12.03.7.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.7/CoreStudy_Windows_Setup_2026.12.03.7.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Mac_AppleSilicon_2026.12.03.8.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Mac_Intel_2026.12.03.8.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.8/CoreStudy_Windows_Setup_2026.12.03.8.exe"
  }
 }
