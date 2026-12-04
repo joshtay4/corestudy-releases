@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03.4",
- "notes": "New: a Plan tab. Enter your exam date, rotations (type them or upload your schedule), the books you want to finish and your question banks, and get a daily checklist that ticks itself from your reading, Anki and question counts. Today's plan also shows on the Dashboard, and the plan exports to your calendar.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.4",
+ "version": "2026.12.03.5",
+ "notes": "Plan tab: change your plan by saying what changed (with an AI) or with quick buttons, a weekly check-in, progress by section, and a way to mark work you'd already done before starting. RadPrimer and BoardVitals questions per section are built in. Books: after adding a book, choose to keep it for reference, add it to your plan, or make Anki cards from the whole book or chosen sections (you review them first). Setup \u2192 Features lets you turn off any of these, with no reminders.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.5",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Mac_AppleSilicon_2026.12.03.4.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Mac_Intel_2026.12.03.4.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Windows_Setup_2026.12.03.4.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.5/CoreStudy_Mac_AppleSilicon_2026.12.03.5.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.5/CoreStudy_Mac_Intel_2026.12.03.5.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.5/CoreStudy_Windows_Setup_2026.12.03.5.exe"
  }
 }
