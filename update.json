@@ -1,4 +1,10 @@
-{"version": "2026.12.03.3",
- "notes": "The setup wizard now offers to tag your other Anki cards with exam topics, with a time estimate.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.3",
- "downloads": {"mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Mac_AppleSilicon_2026.12.03.3.dmg", "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Mac_Intel_2026.12.03.3.dmg", "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.3/CoreStudy_Windows_Setup_2026.12.03.3.exe"}}
+{
+ "version": "2026.12.03.4",
+ "notes": "New: a Plan tab. Enter your exam date, rotations (type them or upload your schedule), the books you want to finish and your question banks, and get a daily checklist that ticks itself from your reading, Anki and question counts. Today's plan also shows on the Dashboard, and the plan exports to your calendar.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.4",
+ "downloads": {
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Mac_AppleSilicon_2026.12.03.4.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Mac_Intel_2026.12.03.4.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.4/CoreStudy_Windows_Setup_2026.12.03.4.exe"
+ }
+}
