@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03.10",
- "notes": "BoardVitals scores: paste your BoardVitals Performance by Subject page (Cmd+A, Cmd+C) on the Dashboard to see your score and risk category (On Track / Needs Improvement / At Risk) by section. The plan counts exactly which BoardVitals questions you have left and puts sections that are At Risk or Need Improvement first, alongside your RadPrimer percentiles. Your scores stay on your computer.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.10",
+ "version": "2026.12.03.11",
+ "notes": "Plan: reading is consolidated to one book a day (two at most when one finishes), read straight through in page order, carrying on with the book you're on. Books with a finish date are read at an even pace up to that date. On days without a rotation, the day's cards and questions follow what you're reading.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.11",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.10/CoreStudy_Mac_AppleSilicon_2026.12.03.10.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.10/CoreStudy_Mac_Intel_2026.12.03.10.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.10/CoreStudy_Windows_Setup_2026.12.03.10.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Mac_AppleSilicon_2026.12.03.11.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Mac_Intel_2026.12.03.11.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Windows_Setup_2026.12.03.11.exe"
  }
 }
