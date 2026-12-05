@@ -1,10 +1,15 @@
 {
- "version": "2026.12.05.2",
- "notes": "Core Study add-on for Anki: your book pages under each card's answer, page scans hidden while you review, and ▶ Study today's plan (today's reviews + your plan's new cards as one deck) from the Dashboard or Anki. Install it from Setup.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.2",
+ "version": "2026.12.05.3",
+ "notes": "One-click updates: from now on, click Install update in Core Study and it downloads, checks and installs the new version and restarts by itself. Also: Study today from your phone or iPad, and a wider dashboard in Anki.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.3",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Mac_AppleSilicon_2026.12.05.2.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Mac_Intel_2026.12.05.2.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Windows_Setup_2026.12.05.2.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Mac_AppleSilicon_2026.12.05.3.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Mac_Intel_2026.12.05.3.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Windows_Setup_2026.12.05.3.exe"
+ },
+ "sha256": {
+  "mac_arm64": "fd1ad22578dbe62432f54e6aa7d4445b3bc127a02825f615ad8438f629fa63df",
+  "mac_x86_64": "0a434fbf5dd37355b347035614c87a4ef2d1324ba439eb03064cb4c3d2fbc1e8",
+  "windows": "6a93a26ff2ba660767430c4f5320982314f04579abf27b82f52d980116ce6aef"
  }
 }
