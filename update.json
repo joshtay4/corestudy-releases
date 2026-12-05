@@ -1,10 +1,10 @@
 {
- "version": "2026.12.03.11",
- "notes": "Plan: reading is consolidated to one book a day (two at most when one finishes), read straight through in page order, carrying on with the book you're on. Books with a finish date are read at an even pace up to that date. On days without a rotation, the day's cards and questions follow what you're reading.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.03.11",
+ "version": "2026.12.04.1",
+ "notes": "Sync with your own Core Study server (Setup → Sync with your server): your plan, checklist, questions, scores and added books stay the same on both. Off unless you set it up.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.04.1",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Mac_AppleSilicon_2026.12.03.11.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Mac_Intel_2026.12.03.11.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.03.11/CoreStudy_Windows_Setup_2026.12.03.11.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.04.1/CoreStudy_Mac_AppleSilicon_2026.12.04.1.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.04.1/CoreStudy_Mac_Intel_2026.12.04.1.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.04.1/CoreStudy_Windows_Setup_2026.12.04.1.exe"
  }
 }
