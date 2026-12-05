@@ -1,10 +1,10 @@
 {
- "version": "2026.12.05.1",
- "notes": "Open Anki from the Dashboard; re-answer your old questions with their images; add Core Study to your iPhone/iPad home screen, with a full-page book reader; light weekends and page ranges in the plan.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.1",
+ "version": "2026.12.05.2",
+ "notes": "Core Study add-on for Anki: your book pages under each card's answer, page scans hidden while you review, and ▶ Study today's plan (today's reviews + your plan's new cards as one deck) from the Dashboard or Anki. Install it from Setup.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.2",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.1/CoreStudy_Mac_AppleSilicon_2026.12.05.1.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.1/CoreStudy_Mac_Intel_2026.12.05.1.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.1/CoreStudy_Windows_Setup_2026.12.05.1.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Mac_AppleSilicon_2026.12.05.2.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Mac_Intel_2026.12.05.2.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.2/CoreStudy_Windows_Setup_2026.12.05.2.exe"
  }
 }
