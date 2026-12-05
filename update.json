@@ -1,15 +1,15 @@
 {
- "version": "2026.12.05.8",
- "notes": "More accurate reading time in the book reader, a 'Read up to here' button for reading done elsewhere, and a study plan that keeps to your page ranges and your own question-bank counts.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.8",
+ "version": "2026.12.05.9",
+ "notes": "Study plan: daily question-bank work can be just a number (Plan → Setup), plus the reader and plan fixes from 2026.12.05.8.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.9",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.8/CoreStudy_Mac_AppleSilicon_2026.12.05.8.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.8/CoreStudy_Mac_Intel_2026.12.05.8.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.8/CoreStudy_Windows_Setup_2026.12.05.8.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.9/CoreStudy_Mac_AppleSilicon_2026.12.05.9.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.9/CoreStudy_Mac_Intel_2026.12.05.9.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.9/CoreStudy_Windows_Setup_2026.12.05.9.exe"
  },
  "sha256": {
-  "mac_arm64": "57357eb5746c9074abdd231731d869b34bf51c7c3c790ac7627644688536bbb5",
-  "mac_x86_64": "b6a81fe8ac77a29c77c9b407bccd935ed9dbe15bfafa4cc80efc8bbfd383a6c1",
-  "windows": "8315263cd3a90ed3af58c328cb2047e938d1e26a576ee40453b406469ed45416"
+  "mac_arm64": "86eada1d518527bae35ee86ad0785c8df44e48308652508beda48ec735d0b017",
+  "mac_x86_64": "a0ddd0a4b86bdaa5d78f9e58cec1a5401cf59000ecd0a9c5edc2c235fcfeddd9",
+  "windows": "bb13c91992a7de2a6fad9ac4f9d1a1d6c219608004f09272dffe844e3ceb649f"
  }
 }
