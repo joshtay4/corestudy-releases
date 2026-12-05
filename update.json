@@ -1,15 +1,15 @@
 {
- "version": "2026.12.05.5",
- "notes": "Public edition support: the setup wizard adds the books from the books package for you (indexed free on your computer), with updated wording for the new Core Study deck.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.5",
+ "version": "2026.12.05.6",
+ "notes": "Books: the books package now comes with ready-made page indexes, so the setup wizard adds those books in under a minute. Any other PDF is still indexed free on your computer.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.6",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.5/CoreStudy_Mac_AppleSilicon_2026.12.05.5.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.5/CoreStudy_Mac_Intel_2026.12.05.5.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.5/CoreStudy_Windows_Setup_2026.12.05.5.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Mac_AppleSilicon_2026.12.05.6.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Mac_Intel_2026.12.05.6.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Windows_Setup_2026.12.05.6.exe"
  },
  "sha256": {
-  "mac_arm64": "48b100d6ae9306f722dda4faac690b524ae7a20bdf876dd46fa563c1231c64c5",
-  "mac_x86_64": "9864542a6653cdd4a6884bceaccfd5f518e1c88a6e1022dfda5505c9ee55b0ab",
-  "windows": "865ce257226f566d1c1cf1b7c339331b378b0dbe33231099c89698ddf963b652"
+  "mac_arm64": "8c8be8bebbeb0b70882a380056b86ced51b5951c6fe5f7e172e52efb1a5ca84d",
+  "mac_x86_64": "dbbbd05d642b09ad529f6cf918979168570ce36230147368a8826caf6de4c94f",
+  "windows": "53056f665a143de726d641e30141837b003bc5be1c3dffc0c1ea03397d47f69c"
  }
 }
