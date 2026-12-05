@@ -1,15 +1,15 @@
 {
- "version": "2026.12.05.3",
- "notes": "One-click updates: from now on, click Install update in Core Study and it downloads, checks and installs the new version and restarts by itself. Also: Study today from your phone or iPad, and a wider dashboard in Anki.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.3",
+ "version": "2026.12.05.4",
+ "notes": "Beta testing: anonymous usage sharing (on by default, explained on screen, off in one click under Setup → Beta testing), a Send feedback box, and a separate opt-in (off by default) for future research. Also: Study today from your phone or iPad, a wider dashboard in Anki, Gemini free-tier defaults, and a Grok subscription option.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.4",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Mac_AppleSilicon_2026.12.05.3.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Mac_Intel_2026.12.05.3.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.3/CoreStudy_Windows_Setup_2026.12.05.3.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.4/CoreStudy_Mac_AppleSilicon_2026.12.05.4.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.4/CoreStudy_Mac_Intel_2026.12.05.4.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.4/CoreStudy_Windows_Setup_2026.12.05.4.exe"
  },
  "sha256": {
-  "mac_arm64": "fd1ad22578dbe62432f54e6aa7d4445b3bc127a02825f615ad8438f629fa63df",
-  "mac_x86_64": "0a434fbf5dd37355b347035614c87a4ef2d1324ba439eb03064cb4c3d2fbc1e8",
-  "windows": "6a93a26ff2ba660767430c4f5320982314f04579abf27b82f52d980116ce6aef"
+  "mac_arm64": "58655a75ad18995921e3fde18c5156e421c0b4125fa47d4025e36d4a226c5512",
+  "mac_x86_64": "74cf0e2299b63a4a9d4ef8962044f393ff95f1d1b9757e9582f8c6a96665038b",
+  "windows": "3514c59297a5b0ee933c2f65038ce5ae04acbf9def80afe140245a975c750797"
  }
 }
