@@ -1,15 +1,15 @@
 {
- "version": "2026.12.05.6",
- "notes": "Books: the books package now comes with ready-made page indexes, so the setup wizard adds those books in under a minute. Any other PDF is still indexed free on your computer.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.6",
+ "version": "2026.12.05.7",
+ "notes": "Beta: installs from a personal invite link now show up under that invite, so your feedback reaches the right person.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.05.7",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Mac_AppleSilicon_2026.12.05.6.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Mac_Intel_2026.12.05.6.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.6/CoreStudy_Windows_Setup_2026.12.05.6.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.7/CoreStudy_Mac_AppleSilicon_2026.12.05.7.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.7/CoreStudy_Mac_Intel_2026.12.05.7.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.05.7/CoreStudy_Windows_Setup_2026.12.05.7.exe"
  },
  "sha256": {
-  "mac_arm64": "8c8be8bebbeb0b70882a380056b86ced51b5951c6fe5f7e172e52efb1a5ca84d",
-  "mac_x86_64": "dbbbd05d642b09ad529f6cf918979168570ce36230147368a8826caf6de4c94f",
-  "windows": "53056f665a143de726d641e30141837b003bc5be1c3dffc0c1ea03397d47f69c"
+  "mac_arm64": "c5950e5dfdee85067e563ce2128c8e8323942d2a2450b9ac0a40d7e1b1b81b00",
+  "mac_x86_64": "b7571ce8a40a37bbebb5809775650567fed8e1949f91af8ed3a9aa8cbb09d3e7",
+  "windows": "5a576c591073fedf95d7e8ab467357f2f414e6d40588e339d14effa958df732c"
  }
 }
