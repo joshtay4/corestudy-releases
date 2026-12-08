@@ -1,15 +1,15 @@
 {
- "version": "2026.12.08.1",
- "notes": "Lecture notes: type notes in lecture and see matching topics, book pages and your Anki cards as you type; star lines and draft Anki cards from them afterwards. Questions: Today / This week / Earlier tabs, and step through recent questions one at a time to unsuspend or add cards. Radiopaedia search on the dashboard, topic pages and lecture notes. Study plan: driven by what you need to finish by your dates (hours balance the load and set each task's time); questions the extension saves count toward the plan; you can leave chosen sections' new cards out of the plan.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.08.1",
+ "version": "2026.12.08.2",
+ "notes": "iPad mode: use Core Study on your iPad through this computer (Setup → iPad). Bring in your web account: if you tried Core Study on the web, bring your questions, plan and lecture notes into the app with a move code (welcome screen or Setup). The Core Study Anki add-on can also connect to a Core Study web account.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.08.2",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.1/CoreStudy_Mac_AppleSilicon_2026.12.08.1.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.1/CoreStudy_Mac_Intel_2026.12.08.1.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.1/CoreStudy_Windows_Setup_2026.12.08.1.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Mac_AppleSilicon_2026.12.08.2.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Mac_Intel_2026.12.08.2.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Windows_Setup_2026.12.08.2.exe"
  },
  "sha256": {
-  "mac_arm64": "29ea9faa62ea99f9ee126af2a654c1f6defbe0320696b941c836c3665b92f52f",
-  "mac_x86_64": "849fe1bf7a76443c8a2f0f74ca83eb78bd6c1fa164a1b65ed4fb723a23346e9d",
-  "windows": "78d4b4600b5ebca35e0058e11cc5894403d5c80c7e804c9fa94597dcf27b8099"
+  "mac_arm64": "83eb7bc0ffcb6ffea22ac05530442356a70abcb978b2736319de6f7acd705eb3",
+  "mac_x86_64": "bc4cb0fd4dd4edf36c0c3b84449928a7588e12f92ffc3a8df753de8e99890582",
+  "windows": "001769a276dce67d01dd0e518b23db07b14afea6a6204140ca16f90fe2575a55"
  }
 }
