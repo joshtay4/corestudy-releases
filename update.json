@@ -1,15 +1,15 @@
 {
- "version": "2026.12.09.1",
- "notes": "RadPrimer questions without an AI account: when you answer a RadPrimer question, Core Study now saves it with your answer and right or wrong, and finds its ABR topics with the free tagger on your computer. An AI is only needed for writing cards from your misses. If your AI runs out of usage, captured questions wait and are tagged when it's back, instead of failing. Study plan: RadPrimer can be planned by level (Basic and Intermediate), each with its own finish date.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.09.1",
+ "version": "2026.12.09.2",
+ "notes": "Better topics without an AI account: the free question tagger now uses a stronger model (a one-time 133 MB download, done automatically in the background). In our test it found the right exam section about 8 times in 10, up from 7, and was far off half as often. It also knows adult patients aren't pediatric cases. Includes everything in 2026.12.09.1: RadPrimer questions saved and tagged without AI, questions waiting out AI usage limits, and RadPrimer Basic and Intermediate in the study plan.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.09.2",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Mac_AppleSilicon_2026.12.09.1.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Mac_Intel_2026.12.09.1.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Windows_Setup_2026.12.09.1.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.2/CoreStudy_Mac_AppleSilicon_2026.12.09.2.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.2/CoreStudy_Mac_Intel_2026.12.09.2.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.2/CoreStudy_Windows_Setup_2026.12.09.2.exe"
  },
  "sha256": {
-  "mac_arm64": "b727100df44470abebdf2bd486ff58707227243ea971d598209a468dc63bba74",
-  "mac_x86_64": "d4b7a757497ad049bd174267014235eb193ebb3b24a3bbb588bca3d102340e87",
-  "windows": "9a653522a6c897ef8bba97b63ca9d57baec652908eccd09266929b54fe295ab2"
+  "mac_arm64": "3615235cfbd6c7a00d000c523e1c5213a7df9904229020f563febdf37d95a9fc",
+  "mac_x86_64": "a3835a59d54c3ba774a60488dfa9c364511eddc19d82dd438a10f3f9ff507a56",
+  "windows": "1b43dcfe7ab5a3619d472d544db90e98d312db93c26eb01433f120c184774eaf"
  }
 }
