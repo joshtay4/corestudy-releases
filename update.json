@@ -1,15 +1,15 @@
 {
- "version": "2026.12.08.2",
- "notes": "iPad mode: use Core Study on your iPad through this computer (Setup → iPad). Bring in your web account: if you tried Core Study on the web, bring your questions, plan and lecture notes into the app with a move code (welcome screen or Setup). The Core Study Anki add-on can also connect to a Core Study web account.",
- "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.08.2",
+ "version": "2026.12.09.1",
+ "notes": "RadPrimer questions without an AI account: when you answer a RadPrimer question, Core Study now saves it with your answer and right or wrong, and finds its ABR topics with the free tagger on your computer. An AI is only needed for writing cards from your misses. If your AI runs out of usage, captured questions wait and are tagged when it's back, instead of failing. Study plan: RadPrimer can be planned by level (Basic and Intermediate), each with its own finish date.",
+ "page": "https://github.com/joshtay4/corestudy-releases/releases/tag/v2026.12.09.1",
  "downloads": {
-  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Mac_AppleSilicon_2026.12.08.2.dmg",
-  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Mac_Intel_2026.12.08.2.dmg",
-  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.08.2/CoreStudy_Windows_Setup_2026.12.08.2.exe"
+  "mac_arm64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Mac_AppleSilicon_2026.12.09.1.dmg",
+  "mac_x86_64": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Mac_Intel_2026.12.09.1.dmg",
+  "windows": "https://github.com/joshtay4/corestudy-releases/releases/download/v2026.12.09.1/CoreStudy_Windows_Setup_2026.12.09.1.exe"
  },
  "sha256": {
-  "mac_arm64": "83eb7bc0ffcb6ffea22ac05530442356a70abcb978b2736319de6f7acd705eb3",
-  "mac_x86_64": "bc4cb0fd4dd4edf36c0c3b84449928a7588e12f92ffc3a8df753de8e99890582",
-  "windows": "001769a276dce67d01dd0e518b23db07b14afea6a6204140ca16f90fe2575a55"
+  "mac_arm64": "b727100df44470abebdf2bd486ff58707227243ea971d598209a468dc63bba74",
+  "mac_x86_64": "d4b7a757497ad049bd174267014235eb193ebb3b24a3bbb588bca3d102340e87",
+  "windows": "9a653522a6c897ef8bba97b63ca9d57baec652908eccd09266929b54fe295ab2"
  }
 }
